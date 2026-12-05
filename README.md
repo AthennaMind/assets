@@ -1,5 +1,14 @@
-## TmuxDE assets
+## AthennaMind assets
 
-Media for the [TmuxDE](https://github.com/AthennaMind/tmuxde) documentation. Binaries live here so the main repository history stays small.
+Media for the documentation of AthennaMind projects. Binaries live here so the project repositories stay small.
 
-`showcase/` holds the clips embedded in [docs/SHOWCASE.md](https://github.com/AthennaMind/tmuxde/blob/main/docs/SHOWCASE.md). Each clip exists as a 1920x1080 GIF and as an MP4. Recorded on the development stack with a headless browser.
+One folder per project. Files sit directly in it, no subfolders.
+
+- `tmuxde/` holds the clips embedded in [TmuxDE docs/SHOWCASE.md](https://github.com/AthennaMind/tmuxde/blob/main/docs/SHOWCASE.md). Each clip exists as a 1920x1080 GIF and as an MP4. Recorded on the development stack with a headless browser.
+- `opnsense-exporter/` holds the Grafana dashboard screenshots in the [opnsense-exporter](https://github.com/AthennaMind/opnsense-exporter) README and docs.
+
+Link to a file through its raw URL:
+
+```
+https://raw.githubusercontent.com/AthennaMind/assets/main/<project>/<file>
+```
